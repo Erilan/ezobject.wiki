@@ -15,12 +15,12 @@ The problem is that each "render controller" call generates a new Symfony query,
 We have developed a simple model encapsulating a location and its content (as both are often used together) into an "eZObjectWrapper".
 
 
-<image>
+![](https://raw.githubusercontent.com/ballinette/ezobject/master/doc/images/ezObjectWrapper-1.png)
 
 
 This model can be extended, in order to override or add setters and getters for sepcific FieldTpes (examples : get an image coming from an object relation, get children, etc.)
 
-<image>
+![](https://raw.githubusercontent.com/ballinette/ezobject/master/doc/images/ezObjectWrapper-2.png)
 
 
 So, rather than getting all the data within the main controller, we can better retriev the eZObjectWrapper for each location to display, and pass it to the view.
@@ -41,7 +41,7 @@ Example :
 
 To get the eZObjectWrapper object associated to a given location, we use a factory containg following building function :
 
-<image>
+![](https://raw.githubusercontent.com/ballinette/ezobject/master/doc/images/eZObjectWrapper-factory.png)
 
     public function buildeZObjectWrapper($locationInfo)
     {
