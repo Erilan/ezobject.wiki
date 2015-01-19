@@ -134,8 +134,7 @@ In the main controller, we load, for each search results, its related eZObjectWr
         foreach( $searchLocations as $location ) {
            $searchResult[] = $factory->buildeZObjectWrapper($location); 
         }
-        return $this->render(  'MyBundle::search.html.twig', array( 
-'searchResult' => $searchResult ) );
+        return $this->render(  'MyBundle::search.html.twig', array( 'searchResult' => $searchResult ) );
     }
 
 In the main view, we just have to display each result like that :
